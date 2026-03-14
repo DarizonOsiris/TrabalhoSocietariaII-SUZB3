@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suzano S.A. — CPC 29 · Investor Briefing 2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════
+   TOKENS
+═══════════════════════════════════════════════════ */
+:root {
+  --g900: #0D2818;
+  --g800: #133520;
+  --g700: #1D5C2E;
+  --g600: #2E7D46;
+  --g500: #3D9E5A;
+  --g400: #5BBF76;
+  --g300: #85D49A;
+  --g200: #C3EDD0;
+  --g100: #EAF7EE;
+  --g50:  #F4FBF6;
+  --gold: #C8A84B;
+  --gold-light: #F0D98A;
+  --amber: #D97706;
+  --red:   #DC2626;
+  --ink:   #0F1A13;
+  --muted: #5A7063;
+  --border: rgba(45,120,70,.18);
+  --card-bg: rgba(255,255,255,.92);
+  --ff-display: 'Playfair Display', Georgia, serif;
+  --ff-body:    'DM Sans', system-ui, sans-serif;
+  --ff-mono:    'DM Mono', monospace;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --radius: 12px;
+}
+
+/* ═══════════════════════════════════════════════════
+   RESET & BASE
+═══════════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--ff-body);
+  background: var(--g900);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+/* ═══════════════════════════════════════════════════
+   SCROLLBAR
+═══════════════════════════════════════════════════ */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--g800); }
+::-webkit-scrollbar-thumb { background: var(--g500); border-radius: 3px; }
+
+/* ═══════════════════════════════════════════════════
+   NOISE TEXTURE OVERLAY
+═══════════════════════════════════════════════════ */
+body::before {
+  content:''; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  opacity:.4;
+}
+
+/* ═══════════════════════════════════════════════════
+   NAV
+═══════════════════════════════════════════════════ */
+nav {
+  position: fixed; top:0; left:0; right:0; z-index:100;
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 0 2.5rem;
+  height: 64px;
+  background: rgba(13,40,24,.85);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(93,191,118,.12);
+}
+.nav-logo {
+  font-family: var(--ff-display);
+  font-size: 1.25rem; font-weight:700;
+  color:#fff; letter-spacing:-.02em;
+  display:flex; align-items:center; gap:.6rem;
+}
+.nav-logo span { color: var(--g400); }
+.nav-dot {
+  width:8px; height:8px; border-radius:50%;
+  background: var(--g400);
+  animation: pulse 2.5s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%,100%{ opacity:1; transform:scale(1); }
+  50%{ opacity:.5; transform:scale(.8); }
+}
+.nav-links {
+  display:flex; gap:2rem; list-style:none;
+}
+.nav-links a {
+  color: rgba(255,255,255,.65);
+  text-decoration:none; font-size:.85rem; font-weight:500;
+  letter-spacing:.04em; text-transform:uppercase;
+  transition: color .2s;
+}
+.nav-links a:hover { color: var(--g300); }
+.nav-tag {
+  font-family: var(--ff-mono);
+  font-size:.75rem; color: var(--g400);
+  border: 1px solid rgba(93,191,118,.35);
+  padding:.25rem .7rem; border-radius:20px;
+  letter-spacing:.06em;
+}
+
+/* ═══════════════════════════════════════════════════
+   HERO
+═══════════════════════════════════════════════════ */
+#hero {
+  min-height: 100vh;
+  display: flex; flex-direction:column; justify-content:center;
+  position:relative; overflow:hidden;
+  padding: 0 2.5rem;
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 40%, rgba(45,126,70,.28) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 80% at 10% 80%, rgba(13,40,24,.8) 0%, transparent 70%),
+    linear-gradient(160deg, var(--g900) 0%, #0a2010 50%, #0e2d1a 100%);
+}
+
+/* animated organic rings */
+.ring {
+  position:absolute; border-radius:50%;
+  border: 1px solid rgba(93,191,118,.08);
+  animation: spin linear infinite;
+}
+.ring:nth-child(1){ width:600px;height:600px; right:-180px; top:-100px; animation-duration:40s; }
+.ring:nth-child(2){ width:900px;height:900px; right:-350px; top:-250px; animation-duration:65s; animation-direction:reverse; }
+.ring:nth-child(3){ width:380px;height:380px; left:-100px; bottom:-80px; animation-duration:50s; border-color:rgba(200,168,75,.06); }
+@keyframes spin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+
+.hero-content { position:relative; z-index:1; max-width:780px; }
+.hero-kicker {
+  display:inline-flex; align-items:center; gap:.5rem;
+  font-family: var(--ff-mono); font-size:.75rem;
+  color: var(--g400); letter-spacing:.1em; text-transform:uppercase;
+  background: rgba(61,158,90,.1); border: 1px solid rgba(61,158,90,.25);
+  padding:.35rem 1rem; border-radius:20px; margin-bottom:2rem;
+  animation: fadeUp .8s var(--ease) both;
+}
+.hero-kicker::before {
+  content:''; width:6px;height:6px; border-radius:50%;
+  background:var(--g400); animation: pulse 2s infinite;
+}
+.hero-h1 {
+  font-family: var(--ff-display);
+  font-size: clamp(3rem,6vw,5.5rem);
+  font-weight:900; line-height:1.02;
+  color:#fff; letter-spacing:-.03em;
+  animation: fadeUp .9s .1s var(--ease) both;
+}
+.hero-h1 em { color: var(--g400); font-style:normal; }
+.hero-sub {
+  margin-top:1.5rem; max-width:560px;
+  font-size:1.1rem; line-height:1.65;
+  color: rgba(255,255,255,.6);
+  animation: fadeUp 1s .2s var(--ease) both;
+}
+.hero-meta {
+  display:flex; gap:2.5rem; margin-top:2.5rem;
+  animation: fadeUp 1s .3s var(--ease) both;
+}
+.hero-meta-item { display:flex; flex-direction:column; gap:.25rem; }
+.hero-meta-item .label {
+  font-size:.72rem; font-weight:600; letter-spacing:.08em;
+  text-transform:uppercase; color: var(--muted);
+}
+.hero-meta-item .val {
+  font-family: var(--ff-display); font-size:1.6rem; font-weight:700; color:#fff;
+}
+.hero-meta-item .val.green { color: var(--g400); }
+.hero-meta-item .val.gold  { color: var(--gold); }
+.hero-cta-row {
+  display:flex; gap:1rem; margin-top:3rem;
+  animation: fadeUp 1s .4s var(--ease) both;
+}
+.btn-primary {
+  background: var(--g600); color:#fff;
+  border:none; padding:.85rem 2rem; border-radius:8px;
+  font-family:var(--ff-body); font-size:.9rem; font-weight:600;
+  cursor:pointer; transition: background .2s, transform .15s;
+  text-decoration:none; display:inline-block;
+}
+.btn-primary:hover { background:var(--g500); transform:translateY(-1px); }
+.btn-ghost {
+  background:transparent; color:rgba(255,255,255,.7);
+  border: 1px solid rgba(255,255,255,.2); padding:.85rem 2rem;
+  border-radius:8px; font-family:var(--ff-body); font-size:.9rem;
+  font-weight:500; cursor:pointer; transition: all .2s;
+  text-decoration:none; display:inline-block;
+}
+.btn-ghost:hover { border-color:var(--g400); color:var(--g300); }
+.hero-scroll {
+  position:absolute; bottom:2.5rem; left:2.5rem; z-index:1;
+  display:flex; align-items:center; gap:.6rem;
+  color: rgba(255,255,255,.3); font-size:.78rem; letter-spacing:.08em;
+  text-transform:uppercase;
+  animation: fadeUp 1s .6s var(--ease) both;
+}
+.hero-scroll::before {
+  content:''; width:1px; height:40px; background:rgba(255,255,255,.15);
+  animation: scrollLine 2s ease-in-out infinite;
+}
+@keyframes scrollLine{0%,100%{opacity:.3;transform:scaleY(1)}50%{opacity:.8;transform:scaleY(1.3)}}
+@keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+
+/* ═══════════════════════════════════════════════════
+   SECTION COMMON
+═══════════════════════════════════════════════════ */
+section { position:relative; z-index:1; }
+.section-light { background: var(--g50); }
+.section-dark  { background: var(--g900); }
+.section-mid   { background: var(--g800); }
+
+.container { max-width:1200px; margin:0 auto; padding:5rem 2.5rem; }
+.container-wide { max-width:1400px; margin:0 auto; padding:5rem 2.5rem; }
+
+.section-label {
+  display:inline-flex; align-items:center; gap:.5rem;
+  font-family:var(--ff-mono); font-size:.72rem; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase;
+  margin-bottom:1.2rem;
+}
+.section-label.light { color:var(--g600); }
+.section-label.dark  { color:var(--g400); }
+.section-label::before {
+  content:''; width:18px;height:1px;
+}
+.section-label.light::before { background:var(--g600); }
+.section-label.dark::before  { background:var(--g400); }
+
+.section-title {
+  font-family: var(--ff-display);
+  letter-spacing:-.025em; line-height:1.1;
+}
+.section-title.light { color:var(--g900); font-size:clamp(2rem,4vw,3rem); }
+.section-title.dark  { color:#fff; font-size:clamp(2rem,4vw,3rem); }
+.section-title em { font-style:normal; }
+.section-title.light em { color:var(--g600); }
+.section-title.dark  em { color:var(--g400); }
+
+/* ═══════════════════════════════════════════════════
+   KPI STRIP
+═══════════════════════════════════════════════════ */
+#kpis { background:var(--g700); }
+.kpi-grid {
+  display:grid; grid-template-columns:repeat(4,1fr);
+  gap:0;
+}
+.kpi-item {
+  padding:2.2rem 2rem;
+  border-right: 1px solid rgba(255,255,255,.1);
+  position:relative; overflow:hidden;
+  transition: background .25s;
+}
+.kpi-item:last-child { border-right:none; }
+.kpi-item:hover { background:rgba(255,255,255,.06); }
+.kpi-item::after {
+  content:''; position:absolute; bottom:0; left:0; right:0;
+  height:2px; background: var(--g400); transform:scaleX(0); transform-origin:left;
+  transition: transform .4s var(--ease);
+}
+.kpi-item:hover::after { transform:scaleX(1); }
+.kpi-label {
+  font-size:.72rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase;
+  color:rgba(255,255,255,.5); margin-bottom:.5rem;
+}
+.kpi-value {
+  font-family:var(--ff-display); font-size:2.4rem; font-weight:900;
+  color:#fff; letter-spacing:-.02em; line-height:1;
+}
+.kpi-value.gold { color:var(--gold); }
+.kpi-value.light { color:var(--g300); }
+.kpi-caption {
+  margin-top:.5rem; font-size:.8rem; color:rgba(255,255,255,.45);
+}
+.kpi-caption strong { color:rgba(255,255,255,.75); }
+
+/* ═══════════════════════════════════════════════════
+   CARDS / GRID
+═══════════════════════════════════════════════════ */
+.cards-grid {
+  display:grid; gap:1.5rem;
+}
+.cards-grid-2 { grid-template-columns:repeat(2,1fr); }
+.cards-grid-3 { grid-template-columns:repeat(3,1fr); }
+.cards-grid-4 { grid-template-columns:repeat(4,1fr); }
+
+.card {
+  background:var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding:2rem;
+  transition: transform .25s var(--ease), box-shadow .25s;
+  backdrop-filter: blur(8px);
+}
+.card:hover {
+  transform:translateY(-3px);
+  box-shadow:0 20px 60px rgba(0,0,0,.12);
+}
+.card-dark {
+  background:rgba(255,255,255,.04);
+  border-color:rgba(93,191,118,.12); color:#fff;
+}
+.card-dark:hover {
+  background:rgba(255,255,255,.07);
+  box-shadow:0 20px 60px rgba(0,0,0,.4);
+}
+.card-accent {
+  background: linear-gradient(135deg, var(--g700) 0%, var(--g800) 100%);
+  border-color: rgba(93,191,118,.25); color:#fff;
+}
+
+.card-icon {
+  width:44px; height:44px; border-radius:10px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.3rem; margin-bottom:1.2rem;
+  background: rgba(61,158,90,.15);
+}
+.card-icon.gold { background:rgba(200,168,75,.15); }
+.card-icon.amber{ background:rgba(217,119,6,.15); }
+
+.card-title {
+  font-family:var(--ff-display); font-size:1.1rem; font-weight:700;
+  color:var(--g900); margin-bottom:.5rem; letter-spacing:-.01em;
+}
+.card-dark .card-title, .card-accent .card-title { color:#fff; }
+
+.card-text {
+  font-size:.9rem; line-height:1.65; color:var(--muted);
+}
+.card-dark .card-text { color:rgba(255,255,255,.6); }
+.card-accent .card-text { color:rgba(255,255,255,.75); }
+
+.card-big-num {
+  font-family:var(--ff-display);
+  font-size:2.8rem; font-weight:900;
+  letter-spacing:-.03em; line-height:1; margin-bottom:.4rem;
+}
+
+.badge {
+  display:inline-flex; align-items:center; gap:.35rem;
+  font-family:var(--ff-mono); font-size:.7rem; font-weight:500;
+  padding:.28rem .7rem; border-radius:20px; letter-spacing:.04em;
+}
+.badge-green { background:rgba(61,158,90,.12); color:var(--g600); border:1px solid rgba(61,158,90,.25); }
+.badge-gold  { background:rgba(200,168,75,.12); color:var(--gold); border:1px solid rgba(200,168,75,.25); }
+.badge-red   { background:rgba(220,38,38,.1);  color:var(--red);  border:1px solid rgba(220,38,38,.2); }
+.badge-amber { background:rgba(217,119,6,.1);  color:var(--amber);border:1px solid rgba(217,119,6,.2); }
+.badge-dark  { background:rgba(255,255,255,.07);color:rgba(255,255,255,.7); border:1px solid rgba(255,255,255,.12); }
+
+/* ═══════════════════════════════════════════════════
+   TABLES
+═══════════════════════════════════════════════════ */
+.table-wrap {
+  border-radius:var(--radius); overflow:hidden;
+  border:1px solid var(--border);
+  box-shadow:0 4px 24px rgba(0,0,0,.06);
+}
+table { width:100%; border-collapse:collapse; font-size:.875rem; }
+thead tr { background:var(--g700); }
+thead th {
+  padding:.9rem 1.2rem; text-align:left;
+  font-family:var(--ff-mono); font-size:.7rem; font-weight:500;
+  letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.85);
+  white-space:nowrap;
+}
+thead th:not(:first-child) { text-align:right; }
+tbody tr {
+  border-bottom:1px solid var(--border);
+  transition:background .15s;
+}
+tbody tr:last-child { border-bottom:none; }
+tbody tr:hover { background:rgba(61,158,90,.04); }
+tbody tr.highlight { background:rgba(61,158,90,.07); font-weight:600; }
+tbody tr.total {
+  background:var(--g100); font-weight:700;
+  border-top:2px solid var(--g300);
+}
+tbody td {
+  padding:.85rem 1.2rem; color:var(--ink);
+  vertical-align:middle;
+}
+tbody td:not(:first-child) {
+  text-align:right; font-family:var(--ff-mono); font-size:.82rem;
+}
+.td-green { color:var(--g600); font-weight:600; }
+.td-red   { color:var(--red); }
+
+/* dark table variant */
+.table-dark thead tr { background:rgba(255,255,255,.05); }
+.table-dark thead th { color:rgba(255,255,255,.6); }
+.table-dark tbody tr:hover { background:rgba(255,255,255,.03); }
+.table-dark tbody tr.highlight { background:rgba(93,191,118,.1); }
+.table-dark tbody tr.total { background:rgba(93,191,118,.12); }
+.table-dark tbody td { color:rgba(255,255,255,.85); }
+.table-dark { background:rgba(255,255,255,.02); border-color:rgba(93,191,118,.12); }
+
+/* ═══════════════════════════════════════════════════
+   PROGRESS / BARS
+═══════════════════════════════════════════════════ */
+.bar-row { display:flex; flex-direction:column; gap:.5rem; margin-top:1rem; }
+.bar-label-row {
+  display:flex; justify-content:space-between; align-items:baseline;
+}
+.bar-label { font-size:.8rem; font-weight:500; color:var(--muted); }
+.bar-val { font-family:var(--ff-mono); font-size:.82rem; font-weight:600; color:var(--g700); }
+.bar-track {
+  height:6px; background:rgba(45,126,70,.1); border-radius:3px; overflow:hidden;
+}
+.bar-fill {
+  height:100%; border-radius:3px;
+  background:linear-gradient(90deg, var(--g600), var(--g400));
+  transform-origin:left; animation: fillBar .8s .3s var(--ease) both;
+}
+.bar-fill.gold { background:linear-gradient(90deg, var(--gold), var(--gold-light)); }
+@keyframes fillBar { from{transform:scaleX(0)} to{transform:scaleX(1)} }
+
+/* ═══════════════════════════════════════════════════
+   VERDICT CHIPS
+═══════════════════════════════════════════════════ */
+.verdict-row {
+  display:flex; align-items:center; justify-content:space-between;
+  padding:1.2rem 1.5rem; border-radius:10px; margin-bottom:.8rem;
+  background:rgba(255,255,255,.04); border:1px solid rgba(93,191,118,.12);
+  transition:background .2s;
+}
+.verdict-row:hover { background:rgba(255,255,255,.07); }
+.verdict-left { display:flex; align-items:center; gap:1rem; }
+.verdict-letter {
+  width:34px; height:34px; border-radius:50%; flex-shrink:0;
+  display:flex; align-items:center; justify-content:center;
+  background:var(--g700); color:#fff;
+  font-family:var(--ff-mono); font-size:.8rem; font-weight:600;
+}
+.verdict-title { font-weight:600; font-size:.9rem; color:#fff; }
+.verdict-sub { font-size:.78rem; color:rgba(255,255,255,.5); margin-top:.15rem; }
+
+/* ═══════════════════════════════════════════════════
+   CHART — pure CSS bar chart
+═══════════════════════════════════════════════════ */
+.chart-container {
+  padding:1.5rem; border-radius:var(--radius);
+  background:var(--card-bg); border:1px solid var(--border);
+}
+.chart-title {
+  font-family:var(--ff-display); font-weight:700; font-size:1rem;
+  color:var(--g900); margin-bottom:1.5rem;
+}
+.bar-chart {
+  display:flex; align-items:flex-end; gap:1.2rem;
+  height:200px; border-bottom:2px solid var(--border);
+  padding-bottom:8px;
+}
+.bar-group {
+  flex:1; display:flex; flex-direction:column; align-items:center;
+  gap:6px; height:100%; justify-content:flex-end;
+}
+.bar-group-bars { display:flex; gap:4px; align-items:flex-end; height:100%; width:100%; }
+.bar-col {
+  flex:1; border-radius:4px 4px 0 0; min-height:4px;
+  position:relative; cursor:pointer;
+  transition: filter .2s, transform .15s;
+  animation: growBar .7s var(--ease) both;
+}
+.bar-col:hover { filter:brightness(1.15); transform:scaleY(1.02); transform-origin:bottom; }
+.bar-col.green { background:linear-gradient(180deg, var(--g500), var(--g700)); }
+.bar-col.gold  { background:linear-gradient(180deg, var(--gold-light), var(--gold)); }
+.bar-col .tip {
+  position:absolute; bottom:100%; left:50%; transform:translateX(-50%);
+  background:var(--g900); color:#fff; padding:.25rem .5rem;
+  border-radius:4px; font-family:var(--ff-mono); font-size:.68rem;
+  white-space:nowrap; opacity:0; pointer-events:none;
+  transition:opacity .2s; margin-bottom:4px;
+}
+.bar-col:hover .tip { opacity:1; }
+@keyframes growBar { from{transform:scaleY(0); transform-origin:bottom} to{transform:scaleY(1)} }
+.bar-x-label {
+  font-size:.72rem; color:var(--muted); font-weight:500; margin-top:8px;
+}
+.chart-legend {
+  display:flex; gap:1.5rem; margin-top:1rem;
+}
+.legend-item {
+  display:flex; align-items:center; gap:.4rem;
+  font-size:.75rem; color:var(--muted);
+}
+.legend-dot { width:10px;height:10px;border-radius:2px;flex-shrink:0; }
+.legend-dot.green { background:var(--g600); }
+.legend-dot.gold  { background:var(--gold); }
+
+/* ═══════════════════════════════════════════════════
+   TIMELINE / FLOW
+═══════════════════════════════════════════════════ */
+.flow-steps {
+  display:grid; grid-template-columns:repeat(4,1fr);
+  gap:0; position:relative;
+}
+.flow-steps::before {
+  content:''; position:absolute; top:30px; left:12%;right:12%;
+  height:2px; background:linear-gradient(90deg, var(--g600), var(--g400));
+  z-index:0;
+}
+.flow-step {
+  display:flex; flex-direction:column; align-items:center;
+  text-align:center; padding:1rem;
+  position:relative; z-index:1;
+}
+.flow-num {
+  width:60px; height:60px; border-radius:50%;
+  background:var(--g700); border:3px solid var(--g500);
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--ff-display); font-size:1.4rem; font-weight:900;
+  color:#fff; margin-bottom:1rem;
+  box-shadow:0 0 0 6px rgba(45,126,70,.15);
+  transition:background .2s;
+}
+.flow-step:hover .flow-num { background:var(--g600); }
+.flow-step-title { font-weight:700; color:#fff; margin-bottom:.4rem; font-size:.95rem; }
+.flow-step-text  { font-size:.8rem; color:rgba(255,255,255,.55); line-height:1.5; }
+
+/* ═══════════════════════════════════════════════════
+   RISK METER
+═══════════════════════════════════════════════════ */
+.risk-gauge {
+  display:flex; align-items:center; gap:1rem; margin-top:.8rem;
+}
+.risk-dots {
+  display:flex; gap:5px;
+}
+.risk-dot {
+  width:12px;height:12px;border-radius:50%;
+  background:rgba(255,255,255,.12);
+}
+.risk-dot.active.green { background:var(--g400); }
+.risk-dot.active.gold  { background:var(--gold); }
+.risk-dot.active.red   { background:var(--red); }
+.risk-label { font-family:var(--ff-mono); font-size:.75rem; font-weight:600; }
+
+/* ═══════════════════════════════════════════════════
+   DIVIDER
+═══════════════════════════════════════════════════ */
+.divider {
+  height:1px; background:linear-gradient(90deg, transparent, var(--g600), transparent);
+  margin:0;
+}
+.divider-dark {
+  height:1px; background:linear-gradient(90deg, transparent, rgba(93,191,118,.3), transparent);
+}
+
+/* ═══════════════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════════════ */
+footer {
+  background:var(--g900); border-top:1px solid rgba(93,191,118,.1);
+  padding:3rem 2.5rem; text-align:center;
+}
+footer p {
+  color:rgba(255,255,255,.3); font-size:.8rem; line-height:1.8;
+}
+footer strong { color:rgba(255,255,255,.6); }
+
+/* ═══════════════════════════════════════════════════
+   SCROLL REVEAL
+═══════════════════════════════════════════════════ */
+.reveal {
+  opacity:0; transform:translateY(30px);
+  transition: opacity .7s var(--ease), transform .7s var(--ease);
+}
+.reveal.visible { opacity:1; transform:translateY(0); }
+
+/* ═══════════════════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════════════════ */
+@media(max-width:900px){
+  .kpi-grid { grid-template-columns:repeat(2,1fr); }
+  .cards-grid-2,.cards-grid-3,.cards-grid-4 { grid-template-columns:1fr; }
+  .flow-steps { grid-template-columns:repeat(2,1fr); }
+  .flow-steps::before{ display:none; }
+  .nav-links { display:none; }
+}
+@media(max-width:600px){
+  .kpi-grid { grid-template-columns:1fr 1fr; }
+  .hero-meta { flex-wrap:wrap; gap:1.5rem; }
+}
+
+/* ═══════════════════════════════════════════════════
+   STICKY SECTION HEADERS
+═══════════════════════════════════════════════════ */
+.section-anchor { scroll-margin-top:72px; }
+</style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════ -->
+<nav>
+  <div class="nav-logo">
+    <div class="nav-dot"></div>
+    Suzano<span>.IR</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#empresa">Empresa</a></li>
+    <li><a href="#cpc29">CPC 29</a></li>
+    <li><a href="#mensuracao">Mensuração</a></li>
+    <li><a href="#avaliacao">Avaliação</a></li>
+    <li><a href="#indicadores">Indicadores</a></li>
+    <li><a href="#conclusao">Conclusão</a></li>
+  </ul>
+  <div class="nav-tag">DFP 2025 · SUZB3</div>
+</nav>
+
+<!-- ═══ HERO ═══════════════════════════════════════ -->
+<section id="hero">
+  <div class="ring"></div>
+  <div class="ring"></div>
+  <div class="ring"></div>
+  <div class="hero-content">
+    <div class="hero-kicker">CPC 29 · Ativo Biológico · Investor Briefing</div>
+    <h1 class="hero-h1">
+      Suzano S.A.<br>
+      <em>Florestas que</em><br>
+      geram valor
+    </h1>
+    <p class="hero-sub">
+      Análise crítica da aplicação do Pronunciamento Técnico CPC 29 nas Demonstrações Financeiras Padronizadas — exercício findo em 31 de dezembro de 2025. Contabilidade Societária II · Mackenzie.
+    </p>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <span class="label">Ativos Biológicos</span>
+        <span class="val green">R$ 26,1 bi</span>
+      </div>
+      <div class="hero-meta-item">
+        <span class="label">Part. no Ativo Total</span>
+        <span class="val">15,5%</span>
+      </div>
+      <div class="hero-meta-item">
+        <span class="label">Ganho VJ 2025</span>
+        <span class="val gold">R$ 1,5 bi</span>
+      </div>
+      <div class="hero-meta-item">
+        <span class="label">Nível CPC 46</span>
+        <span class="val">3</span>
+      </div>
+    </div>
+    <div class="hero-cta-row">
+      <a href="#empresa" class="btn-primary">Ver análise completa</a>
+      <a href="#indicadores" class="btn-ghost">Indicadores financeiros →</a>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- ═══ KPI STRIP ══════════════════════════════════ -->
+<section id="kpis">
+  <div class="kpi-grid">
+    <div class="kpi-item">
+      <div class="kpi-label">Receita Líquida 2025</div>
+      <div class="kpi-value">R$ 50,1 bi</div>
+      <div class="kpi-caption"><strong>+6%</strong> vs 2024 (R$ 47,4 bi)</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">EBITDA Ajustado</div>
+      <div class="kpi-value light">R$ 21,7 bi</div>
+      <div class="kpi-caption">Margem <strong>43,4%</strong> · exclui efeito CPC 29</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">Lucro Líquido 2025</div>
+      <div class="kpi-value">R$ 13,4 bi</div>
+      <div class="kpi-caption">Reverteu prejuízo de <strong>R$ 7 bi</strong> em 2024</div>
+    </div>
+    <div class="kpi-item">
+      <div class="kpi-label">Alavancagem</div>
+      <div class="kpi-value gold">3,2×</div>
+      <div class="kpi-caption">Dívida líq. / EBITDA · meta ≤ <strong>3,5×</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EMPRESA ════════════════════════════════════ -->
+<section id="empresa" class="section-light section-anchor">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label light">01 · Empresa Analisada</div>
+      <h2 class="section-title light">Suzano S.A. — <em>SUZB3</em></h2>
+      <p style="margin-top:1rem;max-width:640px;color:var(--muted);line-height:1.7;font-size:.95rem;">
+        Maior produtora de celulose de mercado do mundo, a Suzano cultiva florestas de eucalipto em larga escala, tornando os ativos biológicos o elemento central de seu balanço e o principal ponto de aplicação do CPC 29.
+      </p>
+    </div>
+
+    <div class="cards-grid cards-grid-4" style="margin-top:2.5rem;">
+      <div class="card reveal" style="transition-delay:.05s">
+        <div class="card-icon">🌿</div>
+        <div class="card-title">1,2 mi ha</div>
+        <div class="card-text">Área útil plantada de florestas de eucalipto elegível ao cálculo do VJ</div>
+      </div>
+      <div class="card reveal" style="transition-delay:.1s">
+        <div class="card-icon">🏭</div>
+        <div class="card-title">16 fábricas</div>
+        <div class="card-text">Capacidade de 13,4 mi t de celulose/ano + papéis e tissue</div>
+      </div>
+      <div class="card reveal" style="transition-delay:.15s">
+        <div class="card-icon">🌍</div>
+        <div class="card-title">+100 países</div>
+        <div class="card-text">Destinos de exportação — empresa predominantemente exportadora em US$</div>
+      </div>
+      <div class="card reveal" style="transition-delay:.2s">
+        <div class="card-icon gold">📊</div>
+        <div class="card-title">15,5% do ativo</div>
+        <div class="card-text">Ativos biológicos representam R$ 26,1 bi dos R$ 167,9 bi totais</div>
+      </div>
+    </div>
+
+    <!-- tabela balanço rápida -->
+    <div class="reveal" style="margin-top:3rem">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Item — Balanço Consolidado</th>
+              <th>31/12/2025</th>
+              <th>31/12/2024</th>
+              <th>Variação</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight">
+              <td>Ativos Biológicos (não circulante)</td>
+              <td>R$ 26.097 mi</td>
+              <td>R$ 22.283 mi</td>
+              <td class="td-green">▲ +17,1%</td>
+            </tr>
+            <tr>
+              <td>Total do Ativo</td>
+              <td>R$ 167.936 mi</td>
+              <td>R$ 165.936 mi</td>
+              <td class="td-green">▲ +1,2%</td>
+            </tr>
+            <tr>
+              <td>Participação dos ativos biológicos</td>
+              <td><strong>15,5%</strong></td>
+              <td>13,4%</td>
+              <td class="td-green">▲ +2,1 pp</td>
+            </tr>
+            <tr>
+              <td>Dívida Líquida</td>
+              <td>R$ 69.369 mi</td>
+              <td>R$ 79.053 mi</td>
+              <td class="td-green">▼ −12,2%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══ CPC 29 ══════════════════════════════════════ -->
+<section id="cpc29" class="section-dark section-anchor">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label dark">02 · Identificação nas DFP</div>
+      <h2 class="section-title dark">Onde o CPC 29 <em>aparece</em>?</h2>
+    </div>
+
+    <div class="cards-grid cards-grid-2" style="margin-top:2.5rem;">
+      <div class="card card-dark reveal" style="transition-delay:.05s">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:1rem">
+          <span style="font-family:var(--ff-mono);font-size:.72rem;background:var(--g700);color:var(--g300);padding:.3rem .7rem;border-radius:6px;">Nota 3.2.8</span>
+          <span class="badge badge-green">Política Contábil</span>
+        </div>
+        <div class="card-title">Ativos Biológicos — política principal</div>
+        <div class="card-text">Menciona expressamente o CPC 29, define a mensuração ao valor justo menos as despesas de venda, descreve o ciclo florestal de 6-7 anos e a frequência semestral de revisão das premissas.</div>
+      </div>
+
+      <div class="card card-dark reveal" style="transition-delay:.1s">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:1rem">
+          <span style="font-family:var(--ff-mono);font-size:.72rem;background:var(--g700);color:var(--g300);padding:.3rem .7rem;border-radius:6px;">Nota 13</span>
+          <span class="badge badge-green">Nota Dedicada</span>
+        </div>
+        <div class="card-title">Movimentação, premissas e decomposição</div>
+        <div class="card-text">Nota dedicada com conciliação do saldo contábil (item 50 do CPC 29), premissas quantitativas comparativas 2025 vs 2024, decomposição do ganho entre efeito físico e de preço, e gestão de riscos climáticos.</div>
+      </div>
+
+      <div class="card card-dark reveal" style="transition-delay:.15s">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:1rem">
+          <span style="font-family:var(--ff-mono);font-size:.72rem;background:var(--g700);color:var(--g300);padding:.3rem .7rem;border-radius:6px;">Nota 3.1</span>
+          <span class="badge badge-amber">Estimativa Crítica</span>
+        </div>
+        <div class="card-title">Julgamentos e estimativas de maior impacto</div>
+        <div class="card-text">O VJ dos ativos biológicos é listado como uma das estimativas contábeis mais relevantes e subjetivas da Companhia, com discussão explícita dos riscos associados às premissas não observáveis (Nível 3).</div>
+      </div>
+
+      <div class="card card-dark reveal" style="transition-delay:.2s">
+        <div style="display:flex;align-items:center;gap:.8rem;margin-bottom:1rem">
+          <span style="font-family:var(--ff-mono);font-size:.72rem;background:var(--g700);color:var(--g300);padding:.3rem .7rem;border-radius:6px;">EBITDA Aj.</span>
+          <span class="badge badge-gold">Ajuste Gerencial</span>
+        </div>
+        <div class="card-title">Exclusão do resultado não caixa</div>
+        <div class="card-text">A Companhia exclui o ganho na atualização do VJ dos ativos biológicos e o respectivo IR diferido no cálculo do EBITDA Ajustado divulgado ao mercado — reconhecimento explícito de que o efeito CPC 29 é não caixa e não recorrente.</div>
+      </div>
+    </div>
+
+    <!-- Política Contábil -->
+    <div class="reveal" style="margin-top:3rem;">
+      <h3 style="font-family:var(--ff-display);color:#fff;font-size:1.5rem;margin-bottom:1.5rem;">Política contábil adotada</h3>
+      <div class="cards-grid cards-grid-3">
+        <div class="card card-accent reveal" style="transition-delay:.05s">
+          <div class="badge badge-dark" style="margin-bottom:.8rem">Mensuração</div>
+          <div class="card-title">Valor Justo − Despesas de Venda</div>
+          <div class="card-text">Reconhecimento inicial e ao final de cada período. Em linha com o item 12 do CPC 29. Classificado como Nível 3 da hierarquia do CPC 46/IFRS 13.</div>
+        </div>
+        <div class="card card-accent reveal" style="transition-delay:.1s">
+          <div class="badge badge-dark" style="margin-bottom:.8rem">Colheita</div>
+          <div class="card-title">Transferência pelo VJ + custos</div>
+          <div class="card-text">Madeira colhida transferida a estoques pelo valor justo acrescido dos gastos com colheita e frete. Atende ao item 13 do CPC 29.</div>
+        </div>
+        <div class="card card-accent reveal" style="transition-delay:.15s">
+          <div class="badge badge-dark" style="margin-bottom:.8rem">Resultado</div>
+          <div class="card-title">Ganho/Perda no Resultado</div>
+          <div class="card-text">Variação do VJ reconhecida em Receitas / Despesas Operacionais no exercício em que se origina. Atende ao item 26 do CPC 29.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MENSURAÇÃO ══════════════════════════════════ -->
+<section id="mensuracao" class="section-light section-anchor">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label light">03 · Como Mensura</div>
+      <h2 class="section-title light">Income Approach — <em>Nível 3</em></h2>
+      <p style="margin-top:1rem;max-width:620px;color:var(--muted);line-height:1.7;font-size:.95rem;">
+        A Suzano utiliza a abordagem de receita (income approach): valor presente dos fluxos de caixa líquidos projetados para cada ciclo florestal, descontados ao WACC pós-imposto.
+      </p>
+    </div>
+
+    <!-- flow steps -->
+    <div class="flow-steps reveal" style="margin-top:3rem;background:var(--g800);border-radius:16px;padding:2rem;">
+      <div class="flow-step">
+        <div class="flow-num">1</div>
+        <div class="flow-step-title">Inventário</div>
+        <div class="flow-step-text">Mapeia áreas úteis plantadas por talhão a partir do 3º ano de plantio</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">2</div>
+        <div class="flow-step-title">Projeção</div>
+        <div class="flow-step-text">Projeta volume de madeira via IMA por região, material genético e práticas silviculturais</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">3</div>
+        <div class="flow-step-title">Precificação</div>
+        <div class="flow-step-text">Aplica preço bruto médio de venda do eucalipto — pesquisas e transações com terceiros</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">4</div>
+        <div class="flow-step-title">Desconto (WACC)</div>
+        <div class="flow-step-text">Desconta os fluxos ao custo médio ponderado de capital pós-IR, gerando o VJ por região</div>
+      </div>
+    </div>
+
+    <!-- premissas tabela -->
+    <div class="reveal" style="margin-top:3rem;">
+      <h3 style="font-family:var(--ff-display);color:var(--g900);font-size:1.5rem;margin-bottom:1.5rem;">Premissas do Valor Justo — Nota 13 (Consolidado)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Premissa</th>
+              <th>31/12/2025</th>
+              <th>31/12/2024</th>
+              <th>Variação</th>
+              <th>Impacto</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Área útil plantada (ha)</strong></td>
+              <td>1.228.834</td>
+              <td>1.243.191</td>
+              <td class="td-red">▼ −1,2%</td>
+              <td><span class="badge badge-gold">Médio</span></td>
+            </tr>
+            <tr>
+              <td>– Ativos maduros (6-7 anos)</td>
+              <td>173.476 ha</td>
+              <td>191.737 ha</td>
+              <td class="td-red">▼ −9,5%</td>
+              <td><span class="badge badge-amber">Alto</span></td>
+            </tr>
+            <tr>
+              <td>– Ativos imaturos (1-5 anos)</td>
+              <td>1.055.358 ha</td>
+              <td>1.051.454 ha</td>
+              <td class="td-green">▲ +0,4%</td>
+              <td><span class="badge badge-green">Baixo</span></td>
+            </tr>
+            <tr class="highlight">
+              <td><strong>IMA — Incremento Médio Anual (m³/ha/ano)</strong></td>
+              <td><strong>37,46</strong></td>
+              <td>37,62</td>
+              <td class="td-red">▼ −0,4%</td>
+              <td><span class="badge badge-amber">Alto</span></td>
+            </tr>
+            <tr class="highlight">
+              <td><strong>⚡ Preço médio eucalipto (R$/m³)</strong></td>
+              <td><strong>111,90</strong></td>
+              <td>101,38</td>
+              <td class="td-green">▲ +10,4%</td>
+              <td><span class="badge badge-red">Crítico</span></td>
+            </tr>
+            <tr>
+              <td><strong>Taxa de desconto — WACC (pós IR)</strong></td>
+              <td><strong>8,10%</strong></td>
+              <td>8,80%</td>
+              <td class="td-green">▼ −70 bps</td>
+              <td><span class="badge badge-amber">Alto</span></td>
+            </tr>
+            <tr>
+              <td>Ciclo médio de formação florestal</td>
+              <td>6-7 anos</td>
+              <td>6-7 anos</td>
+              <td>—</td>
+              <td><span class="badge badge-green">Estável</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- decomposição do ganho -->
+    <div class="reveal" style="margin-top:3rem;">
+      <h3 style="font-family:var(--ff-display);color:var(--g900);font-size:1.5rem;margin-bottom:1.5rem;">Decomposição do Ganho na Atualização do VJ</h3>
+      <div class="cards-grid cards-grid-2">
+        <div class="chart-container reveal" style="transition-delay:.05s">
+          <div class="chart-title">Ganho por Componente — R$ milhões</div>
+          <div class="bar-chart">
+            <div class="bar-group">
+              <div class="bar-group-bars">
+                <div class="bar-col green" style="height:42%;animation-delay:.1s">
+                  <div class="tip">2025: R$ 325 mi</div>
+                </div>
+                <div class="bar-col gold" style="height:42%;animation-delay:.2s">
+                  <div class="tip">2024: R$ 609 mi</div>
+                </div>
+              </div>
+              <div class="bar-x-label">Físicas + Desconto</div>
+            </div>
+            <div class="bar-group">
+              <div class="bar-group-bars">
+                <div class="bar-col green" style="height:83%;animation-delay:.15s">
+                  <div class="tip">2025: R$ 1.191 mi</div>
+                </div>
+                <div class="bar-col gold" style="height:57%;animation-delay:.25s">
+                  <div class="tip">2024: R$ 822 mi</div>
+                </div>
+              </div>
+              <div class="bar-x-label">Preço da Madeira</div>
+            </div>
+            <div class="bar-group">
+              <div class="bar-group-bars">
+                <div class="bar-col green" style="height:100%;animation-delay:.2s">
+                  <div class="tip">2025: R$ 1.516 mi</div>
+                </div>
+                <div class="bar-col gold" style="height:100%;animation-delay:.3s">
+                  <div class="tip">2024: R$ 1.432 mi</div>
+                </div>
+              </div>
+              <div class="bar-x-label">Total Ganho VJ</div>
+            </div>
+          </div>
+          <div class="chart-legend">
+            <div class="legend-item"><div class="legend-dot green"></div>2025</div>
+            <div class="legend-item"><div class="legend-dot gold"></div>2024</div>
+          </div>
+        </div>
+
+        <div class="card reveal" style="transition-delay:.1s">
+          <div class="card-title" style="margin-bottom:1.2rem;">Efeito dominante: preço da madeira</div>
+          <div class="bar-row">
+            <div class="bar-label-row">
+              <span class="bar-label">⚡ Preço da madeira</span>
+              <span class="bar-val" style="color:var(--g700)">78,5%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width:78.5%"></div>
+            </div>
+          </div>
+          <div class="bar-row" style="margin-top:1rem">
+            <div class="bar-label-row">
+              <span class="bar-label">Físicas + Taxa de desconto</span>
+              <span class="bar-val" style="color:var(--g700)">21,5%</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width:21.5%"></div>
+            </div>
+          </div>
+          <div style="margin-top:1.5rem;padding:1rem;background:var(--g100);border-radius:8px;border-left:3px solid var(--g600)">
+            <div style="font-size:.85rem;color:var(--g800);line-height:1.6">
+              O aumento de <strong>+10,4%</strong> no preço médio do eucalipto (de R$ 101 para R$ 111/m³) foi responsável por <strong>R$ 1,19 bilhão</strong> do ganho total de 2025 — evidenciando a sensibilidade crítica do resultado ao mercado de madeira.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ AVALIAÇÃO CRÍTICA ══════════════════════════ -->
+<section id="avaliacao" class="section-dark section-anchor">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label dark">04 · Avaliação Crítica</div>
+      <h2 class="section-title dark">Como a Suzano se <em>sai?</em></h2>
+    </div>
+
+    <div style="margin-top:2.5rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem;" class="reveal">
+
+      <!-- coluna A: alinhamento, transparência, subjetividade -->
+      <div>
+        <h3 style="font-family:var(--ff-display);color:rgba(255,255,255,.5);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:1.2rem">Conformidade e Qualidade</h3>
+
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <div class="verdict-letter">a</div>
+            <div>
+              <div class="verdict-title">Alinhamento ao CPC 29</div>
+              <div class="verdict-sub">Itens 12, 13, 26 e 50 atendidos — sem exceções</div>
+            </div>
+          </div>
+          <span class="badge badge-green">✔ INTEGRAL</span>
+        </div>
+
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <div class="verdict-letter">b</div>
+            <div>
+              <div class="verdict-title">Clareza e transparência</div>
+              <div class="verdict-sub">Nota 13 supera o mínimo normativo — benchmark setorial</div>
+            </div>
+          </div>
+          <span class="badge badge-green">✔ ELEVADA</span>
+        </div>
+
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <div class="verdict-letter">c</div>
+            <div>
+              <div class="verdict-title">Risco de subjetividade</div>
+              <div class="verdict-sub">Nível 3 — IMA, preço e WACC são não observáveis</div>
+            </div>
+          </div>
+          <span class="badge badge-amber">⚠ ALTO</span>
+        </div>
+
+        <div style="margin-top:1.5rem;padding:1.2rem;background:rgba(255,255,255,.03);border-radius:10px;border:1px solid rgba(93,191,118,.12);">
+          <div style="font-size:.82rem;color:rgba(255,255,255,.55);line-height:1.7">
+            <strong style="color:rgba(255,255,255,.8)">Destaque positivo:</strong> a Nota 13 divulga premissas quantitativas comparativas 2025 vs 2024, decompõe o ganho entre efeito físico e de preço, classifica o ativo no Nível 3 e descreve mecanismos de monitoramento — conteúdo que excede o mínimo exigido pelos itens 46–53 do CPC 29.
+          </div>
+        </div>
+      </div>
+
+      <!-- coluna B: impacto e gerenciamento -->
+      <div>
+        <h3 style="font-family:var(--ff-display);color:rgba(255,255,255,.5);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:1.2rem">Impacto e Riscos</h3>
+
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <div class="verdict-letter">d</div>
+            <div>
+              <div class="verdict-title">Impacta significativamente o resultado?</div>
+              <div class="verdict-sub">Ganho R$ 1,5 bi = 7% do EBITDA e 11,3% do LL</div>
+            </div>
+          </div>
+          <span class="badge badge-red">✔ MATERIAL</span>
+        </div>
+
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <div class="verdict-letter">e</div>
+            <div>
+              <div class="verdict-title">Pode haver gerenciamento de resultados?</div>
+              <div class="verdict-sub">Premissas internas sem benchmark público</div>
+            </div>
+          </div>
+          <span class="badge badge-amber">⚠ MOD-ALTO</span>
+        </div>
+
+        <!-- risk gauge -->
+        <div style="margin-top:1.5rem;padding:1.2rem;background:rgba(255,255,255,.03);border-radius:10px;border:1px solid rgba(93,191,118,.12);">
+          <div style="font-size:.8rem;color:rgba(255,255,255,.5);margin-bottom:1rem;text-transform:uppercase;letter-spacing:.06em;">Fatores de Risco — Gerenciamento</div>
+          <div style="display:flex;flex-direction:column;gap:.7rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span style="font-size:.82rem;color:rgba(255,255,255,.7)">Preço madeira sem cotação pública</span>
+              <div class="risk-gauge">
+                <div class="risk-dots">
+                  <div class="risk-dot active red"></div><div class="risk-dot active red"></div><div class="risk-dot active red"></div><div class="risk-dot"></div><div class="risk-dot"></div>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span style="font-size:.82rem;color:rgba(255,255,255,.7)">IMA baseado em modelos internos</span>
+              <div class="risk-gauge">
+                <div class="risk-dots">
+                  <div class="risk-dot active amber"></div><div class="risk-dot active amber"></div><div class="risk-dot active amber"></div><div class="risk-dot"></div><div class="risk-dot"></div>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span style="font-size:.82rem;color:rgba(255,255,255,.7)">WACC calculado internamente</span>
+              <div class="risk-gauge">
+                <div class="risk-dots">
+                  <div class="risk-dot active amber"></div><div class="risk-dot active amber"></div><div class="risk-dot"></div><div class="risk-dot"></div><div class="risk-dot"></div>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span style="font-size:.82rem;color:rgba(255,255,255,.7)">Revisão semestral (mitigador)</span>
+              <div class="risk-gauge">
+                <div class="risk-dots">
+                  <div class="risk-dot active green"></div><div class="risk-dot active green"></div><div class="risk-dot"></div><div class="risk-dot"></div><div class="risk-dot"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ INDICADORES FINANCEIROS ═══════════════════ -->
+<section id="indicadores" class="section-light section-anchor">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label light">05 · Impactos Econômico-Financeiros</div>
+      <h2 class="section-title light">Reflexos do CPC 29 nos <em>indicadores</em></h2>
+    </div>
+
+    <!-- EBITDA e Margem -->
+    <div class="cards-grid cards-grid-2" style="margin-top:2.5rem;">
+      <div class="chart-container reveal" style="transition-delay:.05s">
+        <div class="chart-title">EBITDA — com e sem CPC 29 (R$ milhões)</div>
+        <div class="bar-chart" style="height:220px">
+          <div class="bar-group">
+            <div class="bar-group-bars">
+              <div class="bar-col green" style="height:100%;animation-delay:.1s">
+                <div class="tip">EBITDA c/ CPC 29 2024: ~R$ 25.281 mi</div>
+              </div>
+              <div class="bar-col gold" style="height:94%;animation-delay:.2s">
+                <div class="tip">EBITDA Ajustado 2024: R$ 23.849 mi</div>
+              </div>
+            </div>
+            <div class="bar-x-label">2024</div>
+          </div>
+          <div class="bar-group">
+            <div class="bar-group-bars">
+              <div class="bar-col green" style="height:92%;animation-delay:.15s">
+                <div class="tip">EBITDA c/ CPC 29 2025: ~R$ 23.252 mi</div>
+              </div>
+              <div class="bar-col gold" style="height:86%;animation-delay:.25s">
+                <div class="tip">EBITDA Ajustado 2025: R$ 21.736 mi</div>
+              </div>
+            </div>
+            <div class="bar-x-label">2025</div>
+          </div>
+        </div>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot green"></div>EBITDA c/ CPC 29 (estimativa)</div>
+          <div class="legend-item"><div class="legend-dot gold"></div>EBITDA Ajustado (excl. CPC 29)</div>
+        </div>
+        <div style="margin-top:1rem;padding:.8rem 1rem;background:var(--g100);border-radius:8px;font-size:.82rem;color:var(--g800);line-height:1.5;border-left:3px solid var(--g600)">
+          ⚡ O ganho do CPC 29 (R$ 1,5 bi) cria uma <strong>"cunha"</strong> entre o EBITDA contábil e o gerencial — relevante para análise de covenants e comparações setoriais.
+        </div>
+      </div>
+
+      <div class="card reveal" style="transition-delay:.1s">
+        <div class="card-title" style="margin-bottom:1.5rem">Indicadores Selecionados — 2025</div>
+        <div class="bar-row">
+          <div class="bar-label-row">
+            <span class="bar-label">Margem Bruta</span>
+            <span class="bar-val">32,4%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:32.4%"></div></div>
+        </div>
+        <div class="bar-row" style="margin-top:.8rem">
+          <div class="bar-label-row">
+            <span class="bar-label">Margem EBITDA Ajustada</span>
+            <span class="bar-val">43,4%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:43.4%"></div></div>
+        </div>
+        <div class="bar-row" style="margin-top:.8rem">
+          <div class="bar-label-row">
+            <span class="bar-label">Ganho VJ / Receita Líquida</span>
+            <span class="bar-val" style="color:var(--gold)">3,0%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill gold" style="width:3%"></div></div>
+        </div>
+        <div class="bar-row" style="margin-top:.8rem">
+          <div class="bar-label-row">
+            <span class="bar-label">Ganho VJ / EBITDA Ajustado</span>
+            <span class="bar-val" style="color:var(--gold)">7,0%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill gold" style="width:7%"></div></div>
+        </div>
+        <div class="bar-row" style="margin-top:.8rem">
+          <div class="bar-label-row">
+            <span class="bar-label">Ganho VJ / Lucro Líquido</span>
+            <span class="bar-val" style="color:var(--amber)">11,3%</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:11.3%;background:linear-gradient(90deg,var(--amber),var(--gold-light))"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Movimentação completa -->
+    <div class="reveal" style="margin-top:3rem">
+      <h3 style="font-family:var(--ff-display);color:var(--g900);font-size:1.5rem;margin-bottom:1.5rem;">Movimentação dos Ativos Biológicos — Nota 13</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Descrição</th>
+              <th>2025 Consolidado (R$ mil)</th>
+              <th>2024 Consolidado (R$ mil)</th>
+              <th>Δ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="total">
+              <td><strong>Saldo no início do exercício</strong></td>
+              <td><strong>22.283.001</strong></td>
+              <td><strong>18.278.582</strong></td>
+              <td class="td-green">▲ +21,9%</td>
+            </tr>
+            <tr>
+              <td>(+) Adições — investimentos florestais</td>
+              <td>7.913.483</td>
+              <td>7.180.450</td>
+              <td class="td-green">▲ +10,2%</td>
+            </tr>
+            <tr>
+              <td>(+) Aquisição de controladas</td>
+              <td>386.518</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>(−) Exaustões — colheita / transferência a estoques</td>
+              <td style="color:var(--red)">(5.352.271)</td>
+              <td style="color:var(--red)">(4.831.916)</td>
+              <td class="td-red">▼ +10,8%</td>
+            </tr>
+            <tr>
+              <td>(+) Transferências</td>
+              <td>15.233</td>
+              <td>102.790</td>
+              <td class="td-red">▼ −85,2%</td>
+            </tr>
+            <tr class="highlight">
+              <td><strong>⚡ (+) Ganho na atualização do Valor Justo</strong></td>
+              <td class="td-green"><strong>1.516.458</strong></td>
+              <td class="td-green"><strong>1.431.530</strong></td>
+              <td class="td-green">▲ +5,9%</td>
+            </tr>
+            <tr>
+              <td>(−) Alienações</td>
+              <td style="color:var(--red)">(107.815)</td>
+              <td style="color:var(--red)">(130.922)</td>
+              <td class="td-green">▼ −17,6%</td>
+            </tr>
+            <tr>
+              <td>(−) Baixas</td>
+              <td style="color:var(--red)">(170.925)</td>
+              <td style="color:var(--red)">(114.298)</td>
+              <td class="td-red">▲ +49,5%</td>
+            </tr>
+            <tr class="total">
+              <td><strong>= Saldo no final do exercício</strong></td>
+              <td><strong>26.097.164</strong></td>
+              <td><strong>22.283.001</strong></td>
+              <td class="td-green">▲ +17,1%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Endividamento + Fluxo de caixa -->
+    <div class="cards-grid cards-grid-2" style="margin-top:3rem">
+      <div class="card reveal" style="transition-delay:.05s">
+        <div class="card-title" style="margin-bottom:1.2rem">Endividamento e Alavancagem</div>
+        <div class="table-wrap" style="box-shadow:none;border:none;">
+          <table style="font-size:.82rem">
+            <tbody>
+              <tr><td style="font-weight:600">Dívida bruta total</td><td style="text-align:right;font-family:var(--ff-mono)">R$ 94.801 mi (97% LP)</td></tr>
+              <tr><td style="font-weight:600">Dívida líquida</td><td style="text-align:right;font-family:var(--ff-mono)">R$ 69.369 mi · US$ 12,6 bi</td></tr>
+              <tr><td style="font-weight:600">Alavancagem (R$)</td><td class="td-green" style="text-align:right;font-family:var(--ff-mono);font-weight:700">3,2× EBITDA Aj.</td></tr>
+              <tr><td style="font-weight:600">Prazo médio dívida</td><td style="text-align:right;font-family:var(--ff-mono)">78 meses</td></tr>
+              <tr><td style="font-weight:600">Liquidez imediata</td><td style="text-align:right;font-family:var(--ff-mono)">R$ 32.448 mi</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top:1rem;padding:.8rem;background:var(--g100);border-radius:8px;font-size:.8rem;color:var(--g800);line-height:1.5">
+          Os ativos biológicos (+R$ 26 bi) elevam o total do ativo e melhoram <em>aparentemente</em> indicadores de cobertura de dívida — mas sem gerar caixa imediato. Ajuste necessário em análises de crédito.
+        </div>
+      </div>
+
+      <div class="card reveal" style="transition-delay:.1s">
+        <div class="card-title" style="margin-bottom:1.2rem">Fluxo de Caixa — Efeito CPC 29</div>
+        <div style="display:flex;flex-direction:column;gap:.5rem">
+          <div style="display:flex;justify-content:space-between;padding:.7rem 0;border-bottom:1px solid var(--border)">
+            <span style="font-size:.85rem;color:var(--muted)">EBITDA Ajustado 2025</span>
+            <span style="font-family:var(--ff-mono);font-size:.85rem;font-weight:600">R$ 21.736 mi</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:.7rem 0;border-bottom:1px solid var(--border)">
+            <span style="font-size:.85rem;color:var(--muted)">(−) Capex Manutenção</span>
+            <span style="font-family:var(--ff-mono);font-size:.85rem;color:var(--red)">(R$ 7.880 mi)</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:.7rem 0;border-bottom:2px solid var(--g300)">
+            <span style="font-size:.85rem;font-weight:700;color:var(--g700)">= Geração Caixa Operacional</span>
+            <span style="font-family:var(--ff-mono);font-size:.85rem;font-weight:700;color:var(--g700)">R$ 13.856 mi</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:.7rem 0;border-bottom:1px solid var(--border)">
+            <span style="font-size:.85rem;color:var(--muted)">Ganho VJ CPC 29 (não caixa)</span>
+            <span style="font-family:var(--ff-mono);font-size:.85rem;color:var(--amber)">R$ 1.516 mi</span>
+          </div>
+        </div>
+        <div style="margin-top:1rem;padding:.8rem;background:rgba(200,168,75,.08);border-radius:8px;border-left:3px solid var(--gold);font-size:.8rem;line-height:1.5;color:var(--g900)">
+          <strong>⚠ Resultado contábil &gt;&gt; Geração de caixa real.</strong> Divergência de R$ 1,5 bi exige ajuste em modelos de valuation, DCF e análise de covenants de dívida.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONCLUSÃO ═══════════════════════════════════ -->
+<section id="conclusao" class="section-dark section-anchor">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label dark">06 · Conclusão</div>
+      <h2 class="section-title dark">O que isso significa para <em>investidores?</em></h2>
+    </div>
+
+    <div class="cards-grid cards-grid-3" style="margin-top:2.5rem">
+      <div class="card card-dark reveal" style="transition-delay:.05s">
+        <div style="font-size:2rem;margin-bottom:.8rem">✅</div>
+        <div class="card-title">Qualidade da Informação</div>
+        <div class="card-text" style="margin-bottom:1.2rem">A Suzano atende integralmente ao CPC 29, com nível de evidenciação acima da média setorial brasileira.</div>
+        <div style="display:flex;flex-direction:column;gap:.5rem">
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--g400)">▸</span>Conciliação completa (item 50)</div>
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--g400)">▸</span>Premissas comparativas 2025 vs 2024</div>
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--g400)">▸</span>Nível 3 explícito + decomposição do ganho</div>
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--g400)">▸</span>Benchmark positivo no setor</div>
+        </div>
+      </div>
+
+      <div class="card card-dark reveal" style="transition-delay:.1s">
+        <div style="font-size:2rem;margin-bottom:.8rem">📈</div>
+        <div class="card-title">Relevância para Investidores</div>
+        <div class="card-text" style="margin-bottom:1.2rem">O CPC 29 tem impacto material na leitura das demonstrações da Suzano — essencial compreendê-lo para análises consistentes.</div>
+        <div style="display:flex;flex-direction:column;gap:.5rem">
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--gold)">▸</span>15,5% do total do ativo = posição dominante</div>
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--gold)">▸</span>Ganho de R$ 1,5 bi impacta 11,3% do LL</div>
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--gold)">▸</span>Divergência resultado × caixa de R$ 1,5 bi</div>
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--gold)">▸</span>Volatilidade em cenários de stress de preço</div>
+        </div>
+      </div>
+
+      <div class="card card-dark reveal" style="transition-delay:.15s">
+        <div style="font-size:2rem;margin-bottom:.8rem">⚙️</div>
+        <div class="card-title">Pontos de Melhoria</div>
+        <div class="card-text" style="margin-bottom:1.2rem">Oportunidades para elevar ainda mais a qualidade da evidenciação e reduzir o risco percebido de subjetividade.</div>
+        <div style="display:flex;flex-direction:column;gap:.5rem">
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--amber)">▸</span>Tabela de sensibilidade (±10% preço, IMA, WACC)</div>
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--amber)">▸</span>Desagregação VJ por região geográfica</div>
+          <div style="font-size:.8rem;color:rgba(255,255,255,.55);display:flex;gap:.5rem"><span style="color:var(--amber)">▸</span>Metodologia do preço de referência da madeira</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- callout final -->
+    <div class="reveal" style="margin-top:3rem;padding:2.5rem;background:linear-gradient(135deg,rgba(45,126,70,.2),rgba(13,40,24,.4));border:1px solid rgba(93,191,118,.2);border-radius:16px;display:flex;align-items:center;gap:2rem;flex-wrap:wrap">
+      <div style="flex:1;min-width:280px">
+        <div style="font-family:var(--ff-mono);font-size:.72rem;color:var(--g400);letter-spacing:.08em;margin-bottom:.6rem">SÍNTESE ANALÍTICA</div>
+        <div style="font-family:var(--ff-display);font-size:1.4rem;font-weight:700;color:#fff;line-height:1.3">
+          A Suzano é um benchmark positivo de aplicação do CPC 29 — com divulgação que supera a média setorial.
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:.8rem;min-width:200px">
+        <div style="display:flex;align-items:center;gap:.8rem">
+          <span class="badge badge-green" style="white-space:nowrap">✔ Conformidade</span>
+          <span style="font-size:.82rem;color:rgba(255,255,255,.6)">Integral ao CPC 29</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.8rem">
+          <span class="badge badge-green" style="white-space:nowrap">✔ Transparência</span>
+          <span style="font-size:.82rem;color:rgba(255,255,255,.6)">Nota 13 exemplar</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.8rem">
+          <span class="badge badge-amber" style="white-space:nowrap">⚠ Subjetividade</span>
+          <span style="font-size:.82rem;color:rgba(255,255,255,.6)">Inerente ao Nível 3</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ══════════════════════════════════════ -->
+<div class="divider-dark"></div>
+<footer>
+  <p>
+    <strong>Suzano S.A. · Investor Briefing — CPC 29</strong><br>
+    Contabilidade Societária II · Universidade Presbiteriana Mackenzie<br>
+    Profa. Dra. Patricia Satomi Nishimura · Março 2026<br><br>
+    Fonte: DFP Suzano S.A. — Exercício findo em 31/12/2025 (ITR 4T25) · CPC 29 Rev. 19 · CPC 46
+  </p>
+</footer>
+
+<script>
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin:'0px 0px -40px 0px' });
+reveals.forEach(r => io.observe(r));
+
+// Stagger children on grid enter
+document.querySelectorAll('.cards-grid').forEach(grid => {
+  const cards = grid.querySelectorAll('.reveal');
+  cards.forEach((c, i) => {
+    if (!c.style.transitionDelay) c.style.transitionDelay = (i * 0.07) + 's';
+  });
+});
+
+// Active nav link on scroll
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 120) current = s.id;
+  });
+  navLinks.forEach(a => {
+    a.style.color = a.getAttribute('href') === '#'+current
+      ? 'var(--g300)' : '';
+  });
+}, { passive: true });
+</script>
+</body>
+</html>
